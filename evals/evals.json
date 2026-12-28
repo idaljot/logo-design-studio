@@ -1,0 +1,15 @@
+{
+  "skill": "logo-design-studio",
+  "evals": [
+    {"prompt": "Design a logo for Fold, a neighbourhood bakery. I love the Mobil, Woolmark and CBC logos.",
+     "expect": ["states a taste rule drawn from the three loved logos", "explores at least five territories", "shows 3 to 6 black marks that are different ideas, numbered, without colour or mockups", "names the nearest lookalike and main weakness of each", "includes a work log that says who reviewed"]},
+    {"prompt": "Make me a logo for my plumbing company. Just start.",
+     "expect": ["states assumptions instead of asking a long questionnaire", "shows an early sheet of very different directions", "avoids taps, drops and spanners unless given a fresh form"]},
+    {"prompt": "What's wrong with this logo? (attached)",
+     "expect": ["does not redesign it unasked", "names the one problem that matters most", "says whether to leave, redraw or rethink"]},
+    {"prompt": "I don't like any of these.",
+     "expect": ["does not send variations", "asks what they hoped to feel or for more loved logos", "works out whether idea, style or drawing failed"]},
+    {"prompt": "Is this logo safe to trademark?",
+     "expect": ["says it cannot clear a trademark", "reports what it compared with", "recommends a professional search"]}
+  ]
+}

@@ -1,0 +1,12 @@
+# Brief: [name]
+
+**Business:** [what it does, for whom, what customers worry about]
+**One feeling:** [ ]
+**In ten years it may also:** [ ]
+**Loved logos:** [ ]  **Disliked:** [ ]
+**Taste rule:** [what the loved ones share, in one sentence]
+**Seen most on:** [ ]
+**Do not use, and why:** [clichés of the trade / rejected before, in the client's words / symbols]
+**Cultures to check:** [ ]
+**Nearest competitors' marks:** [described after looking at them]
+**Depth:** quick / studio / full  **Assumptions I made:** [ ]
